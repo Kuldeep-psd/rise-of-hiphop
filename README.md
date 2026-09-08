@@ -25,14 +25,31 @@ The static output is in `dist/`. Stop the dev server before running `npm run pre
 
 ## Where to work
 
-- `src/lib/data/story.ts` — the current four narrative chapters. Replace this copy with the new draft.
-- `src/lib/data/discs.ts` — scene sheet titles, descriptions, and image references.
-- `src/lib/components/DiscGallery.svelte` — scene selector, reading guide, and full-size viewer.
+- `src/lib/data/story.ts` — four concise, source-linked historical chapters and their references.
+- `src/lib/data/{bombay,punjabi,delhi,urdu,pune,goa,amd,koshur}.ts` — eight reconstructed, source-linked scene datasets.
+- `src/lib/components/RadialDisc.svelte` — reusable SVG radial timeline; black artist rings and names activate artist filters, while coloured project bands open release details. Geometry is generated from sourced data.
+- `src/lib/components/DiscStudy.svelte` — turntable section, filters, release list, and source details.
+- `src/lib/components/ArtistProfileCard.svelte` — compact artist portrait, one-sentence bio, and a direct music-profile link, opened from artist filters or the artist name in project details.
+- `src/lib/data/artist-profiles.ts` — all 29 sourced artist profiles; portrait and bio provenance is kept in `docs/artist-profiles-*.json`.
+- `src/lib/components/SceneProfileCard.svelte` — the All artists overview for each scene, with a local photograph and a short biography.
+- `src/lib/data/scene-profiles.ts` and `scene-bios.ts` — all eight scene introductions; sources and photo licences are in `docs/scene-bio-sources.json` and `docs/scene-photos-*.json`, with photo attribution in the final source section.
+- `src/lib/components/SceneLocator.svelte` — muted location map; sourced scene coordinates use the India or Pakistan outline and projection in `src/lib/maps/`.
+- `src/lib/components/SceneDeck.svelte` — shared fixed-size Disc/Release list area and previous/next arrows that wrap through the collection. A single live disc settles briefly into place on a switch, with no overlapping record copies; reduced-motion preferences keep it static.
+- `src/lib/data/artwork.ts` — local cover images matched to every project; catalog provenance is in `docs/project-artwork.json`.
+- `src/lib/components/ProjectCover.svelte` — selected release artwork with a link to the catalog and an image-error fallback.
+- `src/lib/data/scenes.ts` — eight registered scenes in original sheet order.
+- `src/lib/charts/` — UTC geometry, overlap layout, scene validation, and types.
+- `docs/scene-collection.md` — collection scope, dates, exceptions, and research notes.
+- `docs/bombay-disc-study.md` — original reconstruction analysis and geometry.
+- `src/lib/components/ScrollJourney.svelte` — native scrolling, sticky map and chapter navigation.
+- `src/lib/components/WorldSpreadMap.svelte` — four sequential geographic stages, with static reduced-motion states.
+- `src/lib/maps/world-outline.ts` — simplified Natural Earth country paths and projection metadata.
+- `src/lib/components/OriginRecord.svelte` — code-drawn opening record graphic.
 - `src/App.svelte` — page composition.
 - `src/app.css` — the visual foundation and responsive layout.
 - `public/assets/` — the preserved original images.
 - `docs/original-narrative.md` — unchanged source narrative, including its graph reference.
-- `docs/content-guide.md` — notes for the next narrative pass.
+- `docs/content-guide.md` — current narrative structure, source policy and editing notes.
 - `docs/preserved-assets.json` — original image checksums checked by `npm test`.
 
 ## Vercel
