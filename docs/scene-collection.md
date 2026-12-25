@@ -31,7 +31,7 @@ Release dates normally follow the exact linked catalog edition. Explicit origina
 
 Artist/label format statements take precedence over platform groupings. Catalog classification is the fallback when a stronger primary classification cannot be established. For example, Snitches Get Stitches follows the artist’s Full Album upload and Apple album classification; Hard Drive Vol.2 and Kshama likewise use their catalog album classification. Dhanji’s artist-described tapes remain mixtapes.
 
-The endpoint2025-01-01 is exclusive. Singles, guest-only appearances, unresolved records, post2024projects and duplicate editions are omitted. Faris Shafi remains on the original Urdu disc with a sourced single anchor and zero eligible full-project bands; no album or EP was invented to fill his lane. Original marks do not name projects, so these selections do not claim exact one-to-one identification of the old image’s bands.
+The endpoint 2025-01-01 is exclusive. Singles, guest-only appearances, unresolved records, projects after 2024 and duplicate editions are omitted. Faris Shafi remains on the original Urdu disc with a sourced single anchor and zero eligible full-project bands; no album or EP was invented to fill his lane. Original marks do not name projects, so these selections do not claim exact one-to-one identification of the old image’s bands.
 
 ## Research and assets
 

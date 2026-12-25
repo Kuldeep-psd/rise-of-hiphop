@@ -21,4 +21,4 @@ Avoid unsupported global genre-dominance statistics, charts reconstructed withou
 
 ## Archived materials
 
-The old city sheets, India/world illustrations and Graph.jpg are no longer displayed. Their files remain unchanged as research references, checked by preservation tests. Graph.jpg lacks a usable source dataset and is not used to support a factual claim. DiscGallery.svelte and discs.ts are legacy source modules, no longer imported by the application.
+The old city sheets, India/world illustrations and Graph.jpg are no longer displayed. Their files remain unchanged as research references, checked by preservation tests. Graph.jpg lacks a usable source dataset and is not used to support a factual claim.

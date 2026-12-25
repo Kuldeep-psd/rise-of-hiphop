@@ -1,5 +1,12 @@
 {
   "name": "rise-of-hiphop",
+  "description": "How hip-hop travelled from the Bronx to South Asia, told through eight record-shaped charts",
+  "license": "MIT",
+  "author": "Kuldeep Singh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kuldeep-psd/rise-of-hiphop.git"
+  },
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -22,6 +29,6 @@
     "@sveltejs/vite-plugin-svelte": "7.3.0",
     "svelte-check": "4.7.6",
     "typescript": "~5.9.3",
-    "vite": "8.2.2"
+    "vite": "8.2.6"
   }
 }
